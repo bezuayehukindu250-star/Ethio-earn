@@ -1,0 +1,7 @@
+{
+  "name": "Ethio Earn App",
+  "description": "A Telegram Mini App for earning Birr through referrals with a secure Telebirr withdrawal system and an advanced admin panel.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
